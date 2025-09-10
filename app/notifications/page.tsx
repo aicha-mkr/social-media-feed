@@ -53,7 +53,7 @@ export default function NotificationsPage() {
             <div className="text-xs text-white/40 mt-1">2 minutes ago</div>
           </div>
           <div className="bg-[#23272f] rounded-xl p-4 text-white shadow">
-            <span className="font-semibold">Jamie Lee</span> commented: "Great work!"
+            <span className="font-semibold">Jamie Lee</span> commented: &quot;Great work!&quot;
             <div className="text-xs text-white/40 mt-1">10 minutes ago</div>
           </div>
           <div className="bg-[#23272f] rounded-xl p-4 text-white shadow">

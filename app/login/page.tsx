@@ -28,8 +28,9 @@ export default function LoginPage() {
       setTimeout(() => router.push("/home"), 350); // let animation play, then navigate
       return;
       router.push("/home");
-    } catch (err: any) {
-      setError(err.message || "Login failed");
+    } catch (err: unknown) {
+      const message = err instanceof Error ? err.message : "Login failed";
+      setError(message);
     } finally {
       setLoading(false);
     }

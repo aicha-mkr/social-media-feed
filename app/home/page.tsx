@@ -595,7 +595,7 @@ export default function HomeFeedPage() {
                     </div>
                     <div className="flex items-end gap-2">
                       <img src={chatContacts.find(c => c.name === openChat)?.avatar} alt="avatar" className="w-7 h-7 rounded-full object-cover border border-blue-700" />
-                      <div className="bg-[#23272f] rounded-2xl px-4 py-2 shadow text-white max-w-[70%]">I'm good, thanks!</div>
+                      <div className="bg-[#23272f] rounded-2xl px-4 py-2 shadow text-white max-w-[70%]">I&apos;m good, thanks!</div>
                     </div>
                   </div>
                 </div>
